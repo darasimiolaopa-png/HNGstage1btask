@@ -1,0 +1,89 @@
+
+.profile-card{
+    background-color: white;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile-card-root-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    border-radius: 10px;
+    width: 30rem;
+}
+figure{
+    position: relative;
+    display: inline;
+}
+img{
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+}
+.uploadBtn{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+.social-links-container li a{
+    color: black;
+    font-size:2rem;
+}
+.user-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:0rem;
+}
+.user-details div{
+    text-align: center;
+}
+.hobbies-dislike-section{
+    display: flex;
+    gap: 3.5rem;
+}
+.social-links-container{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+.hobbies-dislike-section{
+    display: flex;
+    margin-bottom: 1rem;
+}
+.hobbies-container{
+    text-align: left;
+    background-color: white;
+    padding: 0 1rem;
+    border-radius: 5px;
+}
+.hobbies-container ul{
+   padding-left: 0;
+}
+.dislikes-container{
+    text-align: left;
+    background-color: white;
+    padding: 0 1rem;
+    border-radius: 5px;
+}
+.dislikes-container ul{
+   padding-left: 0;
+}
+@media(max-width: 500px){
+    .userbio{
+        width: 20rem;
+    }
+}

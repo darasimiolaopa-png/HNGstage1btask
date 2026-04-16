@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+     <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+</head>
+<body>
+    <article data-testid="test-profile-card" class="profile-card" aria-label="card article">
+        <div class="profile-card-root-container">
+              <div class="user-details">
+                <figure class="imgfig">
+                    <img data-testid="test-user-avatar" src="./assets/profilepic2.jpeg" alt="Avatar"/>
+                </figure>
+                <div>
+                    <h2 data-testid="test-user-name" class="username" aria-label="user name">Olaopa Oluwadarasimi</h2>
+                    <p data-testid="test-user-bio" class="userbio">My name is Olaopa Oluwadarasimi Samuel a skilled frontend.</p>
+                    <span data-testid="test-user-time">Time will display here</span>
+                </div>
+             <div class="links-wrapper">
+                <ul class="social-links-container" data-testid="test-user-social-links">
+                    <li class="social-link" data-testid="test-user-social-twitter"><a href="https://x.com/oluwadara_sam/status/2044008954108211334?s=46" target="_blank" rel="noopener noreferrer"><i class="ph ph-x-logo"></i></a></li>
+                    <li class="social-link" data-testid="test-user-social-linkedIn"><a href="https://www.linkedin.com/posts/oluwadarasimi-olaopa-0b3336293_uiuxdesign-hng-designjourney-activity-7449773279982010368-d187?utm_source=share&utm_medium=member_ios&rcm=ACoAAEcP8AcBlX2xM0fMD2QP6Yen1oYIzfeAnko" target="_blank" rel="noopener noreferrer"><i class="ph ph-linkedin-logo"></i></a></li>
+                </ul>
+             </div>
+            </div> 
+             <section class="hobbies-dislike-section">
+                <div class="hobbies-container">
+                    <h3>Hobbies</h3>
+                     <ul data-testid="test-user-hobbies">
+                        <li>Coding</li>
+                        <li>Taking a stroll</li>
+                        <li>Playing Games</li>
+                     </ul>
+                </div>
+                <div class="dislikes-container">
+                    <h3>Dislikes</h3>
+                     <ul data-testid="test-user-dislikes">
+                        <li>Noise</li>
+                        <li>Cheating</li>
+                        <li>Reading</li>
+                     </ul>
+                </div>
+             </section>
+        </div>
+    </article>
+</body>
+</html>
